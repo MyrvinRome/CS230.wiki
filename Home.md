@@ -17,7 +17,7 @@ In terms of promotional activities, ClassMate plans to engage in giveaways, hack
 
 Considering the ever-growing landscape of online education, ClassMate recognizes the potential of co-development opportunities. Collaborating with online learning platforms, similar to Skillshare, can lead to a  approach where ClassMate provides the collaborative community, and the partner platform contributes their expertise in course content creation. This collaboration aims to enhance the overall educational offerings and diversify the learning resources available to users.
 
-In conclusion, ClassMate's approach involves a holistic integration of technology into its platform, creating a dynamic and collaborative learning space. The strategy includes developing a mobile application for enhanced user engagement, exploring co-marketing strategies with established platforms, and actively participating in promotional activities to expand its user base and foster a vibrant educational community.
+In conclusion, ClassMate's approach involves a holistic integration of technology into its platform, creating a dynamic and collaborative learning space. The strategy includes developing a mobile application for enhanced user engagement, exploring co-marketing strategies with established platforms, and actively participating in promotional activities to expand its user base.
 
 # The Team
 
