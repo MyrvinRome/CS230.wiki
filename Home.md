@@ -1,7 +1,6 @@
 Welcome to the ClassMate wiki!
 # Business Plan
-# Company Name:
-## ClassMate
+# Company Name: ClassMate
 
 
 #Long-Term Vision Statement
