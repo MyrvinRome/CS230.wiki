@@ -4,7 +4,7 @@ Welcome to the ClassMate wiki!
 
 
 # Long-Term Vision Statement
-ClassMate stands out in the education technology landscape by offering a multifaceted platform that goes beyond traditional e-learning experiences. Unlike other platforms, ClassMate provides a diverse set of features, including dedicated spaces for forum discussions, video submissions, an AI assistant, and collaborative learning environments. This unique combination fosters a sense of community among students and educators, enabling them to engage in discussions, share knowledge through videos, and collaborate on various projects. ClassMate is not just an e-learning platform; it's a dynamic community where everyone contributes to the learning experience. Additionally, the platform offers a wide range of courses, allowing students to explore and learn whatever subject they desire. Whether it's through interactive forums, video content, or collaborative projects, ClassMate aims to create a supportive and inclusive environment where individuals can come together to learn, teach, and grow collectively.
+ClassMate stands out in the education technology landscape by offering a multifaceted platform that goes beyond traditional e-learning experiences. Unlike other platforms, ClassMate provides a diverse set of features, including dedicated spaces for forum discussions, video submissions, an AI assistant, and collaborative learning environments. This unique combination fosters a sense of community among students and educators, enabling them to engage in discussions, share knowledge through videos, and collaborate on v#arious projects. ClassMate is not just an e-learning platform; it's a dynamic community where everyone contributes to the learning experience. Additionally, the platform offers a wide range of courses, allowing students to explore and learn whatever subject they desire. Whether it's through interactive forums, video content, or collaborative projects, ClassMate aims to create a supportive and inclusive environment where individuals can come together to learn, teach, and grow collectively.
 
 # External Opportunities
 In the realm of education technology, ClassMate envisions integrating technology into its platform to offer a comprehensive learning experience. By developing innovative features such as forum discussions, video submissions, an AI assistant, and collaborative learning environments, ClassMate aims to optimize the varied facets of educational interaction. These features provide students and educators with real-time feedback, fostering a dynamic and interactive online learning environment.
@@ -84,7 +84,7 @@ Analyzing the success of Coursera, a prominent competitor, provides valuable ins
 # Slogan
 ClassMate, your virtual study buddy.
 
-#Cultural Policy
+# Cultural Policy
 **Cultural Policy for ClassMate:**
 
 **A. Core Values:**
@@ -111,7 +111,7 @@ Fear is not a term we subscribe to; instead, we embrace the challenges that come
 
 Empowering Education, Fostering Inclusivity, Inspiring Growth.
 
-#Ethics Policy
+# Ethics Policy
 **Ethics Policy for ClassMate:**
 
 **Core Items:**
@@ -150,7 +150,7 @@ Empowering Education, Fostering Inclusivity, Inspiring Growth.
 
 ClassMate holds ethical considerations at the core of its operations. The ethics policy revolves around diversity and inclusion, user privacy, transparency, fair access to education, and accountability. These principles guide our decision-making processes, ensuring that ClassMate remains a trustworthy and responsible platform for learners and educators worldwide. In addition, our board members, including Melinda Gates, Tim Cook, and Dr. Fei-Fei Li, bring a diverse range of expertise, aligning with our commitment to ethical practices, technology innovation, and global impact.
 
-#Experimentation and Priorities:
+# Experimentation and Priorities:
 **Experimentation & Priorities for ClassMate:**
 
 **Experimentation (to test OKRs of Strategy):**
