@@ -22,12 +22,15 @@ In conclusion, ClassMate's approach involves a holistic integration of technolog
 # The Team
 
 Myrvin Villegas
+
 Myrvin is a dedicated student at CSUEB, nearing the completion of his bachelor's degree in computer science Myrvin serves as a Co-founder, CEO, and board member of ClassMate, an innovative startup committed to revolutionizing the education technology landscape. As CEO, his primary focus is on steering ClassMate toward positive user experiences, ensuring academic integrity, and shaping the company's long-term vision. 
 
 Isabella Moreno
+
 Isabella is a student at CSUEB on the verge of completing her bachelor's degree in computer science. Within the ClassMate team, Isabella takes on the role of Co-founder, Head of Human Resources, and Board Member. Her perspective on success is related to the happiness and satisfaction of the employees. As the Head of Human Resources, Isabella commits a work environment that nurtures creativity, collaboration, and prioritizes the safety of everyone.
 
 Anish Sakar
+
 Anish, a student at CSUEB pursuing a bachelor's degree in computer science. Holding positions as Co-founder, Head of Marketing, and Board Member, Anish focuses on amplifying the visibility of the ClassMate platform. Anish spreads awareness about ethical business practices that center around consumers' needs and privacy. Anish is dedicated to steering users toward safer and more transparent platforms that prioritize user's over profit.
 
 
